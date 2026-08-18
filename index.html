@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soisob Islam | Digital Art Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website for Soisob Islam, featuring digital art and surreal visual storytelling."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="brand-mark">SI</div>
+          <div class="brand-copy">
+            <span class="brand-name">Soisob Islam</span>
+            <span class="brand-role">Digital Artist</span>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#works">Works</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">Dark</button>
+        </nav>
+      </header>
+
+      <main class="portfolio">
+        <section class="hero" id="about">
+          <div class="hero-copy">
+            <p class="eyebrow">Selected digital compositions</p>
+            <h1>Textures, dreams, and motion.</h1>
+            <p class="intro-text">
+              I create atmospheric digital art that blends surreal forms, emotional color,
+              and layered storytelling into immersive visual experiences.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#works">Explore works</a>
+              <a class="btn btn-secondary" href="#contact">Commission</a>
+            </div>
+          </div>
+
+          <div class="gallery-stage" aria-label="Artwork gallery">
+            <div class="ring-wrap">
+              <div class="ring" id="artRing">
+                <article class="art-item active" data-title="Midnight Bloom" data-meta="Digital painting • 2026">
+                  <img src="assets/art works/img1.png" alt="Midnight Bloom artwork" />
+                </article>
+                <article class="art-item" data-title="Silent Echo" data-meta="Concept art • 2026">
+                  <img src="assets/art works/img2.png" alt="Silent Echo artwork" />
+                </article>
+                <article class="art-item" data-title="Velvet Drift" data-meta="Artwork study • 2025">
+                  <img src="assets/art works/img3.png" alt="Velvet Drift artwork" />
+                </article>
+                <article class="art-item" data-title="Glass Horizon" data-meta="Mixed media • 2025">
+                  <img src="assets/art works/img4.png" alt="Glass Horizon artwork" />
+                </article>
+                <article class="art-item" data-title="Lunar Fold" data-meta="Digital illustration • 2024">
+                  <img src="assets/art works/img5.png" alt="Lunar Fold artwork" />
+                </article>
+                <article class="art-item" data-title="Moody Current" data-meta="Visual story • 2024">
+                  <img src="assets/art works/img6.png" alt="Moody Current artwork" />
+                </article>
+                <article class="art-item" data-title="Ash Bloom" data-meta="Poster work • 2023">
+                  <img src="assets/art works/img7.png" alt="Ash Bloom artwork" />
+                </article>
+                <article class="art-item" data-title="Night Thread" data-meta="Digital drawing • 2023">
+                  <img src="assets/art works/img8.png" alt="Night Thread artwork" />
+                </article>
+                <article class="art-item" data-title="Orbit Memory" data-meta="Series piece • 2023">
+                  <img src="assets/art works/img9.png" alt="Orbit Memory artwork" />
+                </article>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <section class="featured" id="works">
+          <div class="section-heading">
+            <p class="eyebrow">Featured works</p>
+            <a href="#contact">For commissions</a>
+          </div>
+
+          <div class="works-grid">
+            <article class="work-card">
+              <img src="assets/art works/img6.png" alt="Featured artwork one" />
+              <div class="work-copy">
+                <h3>Glass Horizon</h3>
+                <span>Dreamscape series</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="assets/art works/img5.png" alt="Featured artwork two" />
+              <div class="work-copy">
+                <h3>Lunar Fold</h3>
+                <span>Night studies</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <img src="assets/art works/img7.png" alt="Featured artwork three" />
+              <div class="work-copy">
+                <h3>Ash Bloom</h3>
+                <span>Textural motion</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer" id="contact">
+        <div>
+          <p class="footer-label">Available for commissions, collaborations, and creative direction.</p>
+          <div class="contact-list">
+            <a href="tel:+8801978490582">Phone: 01978490582</a>
+            <a href="mailto:soisobislam988@gmail.com">Email: soisobislam988@gmail.com</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" data-close="true"></div>
+      <div class="lightbox-panel" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+        <button class="lightbox-close" id="closeLightbox" type="button" aria-label="Close artwork view">×</button>
+        <img id="lightboxImage" src="" alt="Selected artwork" />
+        <div class="lightbox-info">
+          <p class="lightbox-kicker">Artwork</p>
+          <h3 id="lightboxTitle">Artwork</h3>
+          <p id="lightboxMeta">Digital painting</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
